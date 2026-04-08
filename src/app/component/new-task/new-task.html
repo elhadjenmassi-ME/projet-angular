@@ -1,0 +1,21 @@
+<h1>New task</h1>
+
+<div class="form-container">
+  <label for="title">Task name:</label>
+  <input id="title" type="text" [(ngModel)]="title">
+
+  <label for="description">Task description:</label>
+  <textarea id="description" rows="5" [(ngModel)]="description"></textarea>
+
+  <label for="status">Task status:</label>
+  <select id="status" [(ngModel)]="status">
+    <option value="TODO">TODO</option>
+    <option value="DOING">DOING</option>
+    <option value="DONE">DONE</option>
+  </select>
+
+  <div class="buttons">
+    <button class="create-btn" (click)="createTask()">Create Task</button>
+    <button class="cancel-btn" (click)="cancel()">Cancel</button>
+  </div>
+</div>

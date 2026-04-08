@@ -1,0 +1,19 @@
+.spacer {
+  flex: 1 1 auto;
+}
+
+mat-toolbar {
+  background-color: #2c3036;
+  color: rgb(253, 252, 252);
+  font-weight: bold;
+}
+
+mat-icon {
+  color: rgb(245, 243, 243);
+  margin-right: 4px;
+}
+
+a[mat-button] {
+  color: rgb(243, 233, 233);
+  text-decoration: none;
+}

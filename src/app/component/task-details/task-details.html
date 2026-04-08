@@ -1,0 +1,16 @@
+<div *ngIf="task">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>{{ task.title }}</mat-card-title>
+      <mat-card-subtitle>Status : {{ task.status }}</mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+      <p>{{ task.description }}</p>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <a mat-button [routerLink]="['/task-details', task.id]">Details</a>
+    </mat-card-actions>
+  </mat-card>
+</div>

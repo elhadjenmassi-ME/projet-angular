@@ -1,0 +1,24 @@
+<h1>Task list</h1>
+
+<div class="board">
+  <div class="column">
+    <h2>TODO</h2>
+    @for (task of todoTasks; track task.id) {
+      <app-task [task]="task"></app-task>
+    }
+  </div>
+
+  <div class="column">
+    <h2>DOING</h2>
+    @for (task of doingTasks; track task.id) {
+      <app-task [task]="task"></app-task>
+    }
+  </div>
+
+  <div class="column">
+    <h2>DONE</h2>
+    @for (task of doneTasks; track task.id) {
+      <app-task [task]="task"></app-task>
+    }
+  </div>
+</div>

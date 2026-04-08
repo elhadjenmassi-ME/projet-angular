@@ -1,0 +1,48 @@
+h1 {
+  margin: 20px 30px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin-left: 30px;
+  gap: 10px;
+}
+
+input,
+textarea,
+select {
+  width: 220px;
+  padding: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  width: 350px;
+  resize: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.create-btn {
+  background-color: #2f80ff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}

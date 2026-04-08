@@ -1,0 +1,15 @@
+mat-card {
+  margin: 10px;
+}
+
+.task-link {
+  color: #4b4bc6;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+p {
+  margin-top: 10px;
+  font-size: 14px;
+}
